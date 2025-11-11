@@ -1,4 +1,4 @@
-# GhostTrack
+# GhostTrack codigo no propietatio solo lo modifique
 Useful tool to track location or mobile number, so this tool can be called osint or also information gathering
 
 <img src="https://github.com/HunxByts/GhostTrack/blob/main/asset/bn.png"/>
